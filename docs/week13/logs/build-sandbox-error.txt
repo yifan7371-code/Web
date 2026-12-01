@@ -1,0 +1,18 @@
+$ npm run build
+
+> week11-todo@4.0.0 build
+> tsc --noEmit && vite build
+
+failed to load config from D:\桌面\基于Web的编程\13\第13周最终代码\vite.config.ts
+error during build:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:487:11)
+    at Object.spawn (node:child_process:813:9)
+    at ensureServiceIsRunning (D:\桌面\基于Web的编程\13\第13周最终代码\node_modules\esbuild\lib\main.js:1975:29)
+    at build (D:\桌面\基于Web的编程\13\第13周最终代码\node_modules\esbuild\lib\main.js:1873:26)
+    at bundleConfigFile (file:///D:/%E6%A1%8C%E9%9D%A2/%E5%9F%BA%E4%BA%8EWeb%E7%9A%84%E7%BC%96%E7%A8%8B/13/%E7%AC%AC13%E5%91%A8%E6%9C%80%E7%BB%88%E4%BB%A3%E7%A0%81/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66845:24)
+    at loadConfigFromFile (file:///D:/%E6%A1%8C%E9%9D%A2/%E5%9F%BA%E4%BA%8EWeb%E7%9A%84%E7%BC%96%E7%A8%8B/13/%E7%AC%AC13%E5%91%A8%E6%9C%80%E7%BB%88%E4%BB%A3%E7%A0%81/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66815:27)
+    at resolveConfig (file:///D:/%E6%A1%8C%E9%9D%A2/%E5%9F%BA%E4%BA%8EWeb%E7%9A%84%E7%BC%96%E7%A8%8B/13/%E7%AC%AC13%E5%91%A8%E6%9C%80%E7%BB%88%E4%BB%A3%E7%A0%81/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66416:30)
+    at build (file:///D:/%E6%A1%8C%E9%9D%A2/%E5%9F%BA%E4%BA%8EWeb%E7%9A%84%E7%BC%96%E7%A8%8B/13/%E7%AC%AC13%E5%91%A8%E6%9C%80%E7%BB%88%E4%BB%A3%E7%A0%81/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65503:24)
+    at CAC.<anonymous> (file:///D:/%E6%A1%8C%E9%9D%A2/%E5%9F%BA%E4%BA%8EWeb%E7%9A%84%E7%BC%96%E7%A8%8B/13/%E7%AC%AC13%E5%91%A8%E6%9C%80%E7%BB%88%E4%BB%A3%E7%A0%81/node_modules/vite/dist/node/cli.js:829:11)
+Exit code: 1

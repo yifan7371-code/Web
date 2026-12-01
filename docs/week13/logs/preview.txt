@@ -1,0 +1,6 @@
+$ npm run preview
+
+> week11-todo@4.0.0 preview
+> vite preview --host 127.0.0.1
+
+  ➜  Local:   http://127.0.0.1:4173/

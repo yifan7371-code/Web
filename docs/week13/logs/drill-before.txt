@@ -1,0 +1,8 @@
+课件演练，仅在临时副本中将 src/App.tsx 的 ./pages/TodoPage 改为 ./pages/TodoPages。
+$ npm run build
+
+> week11-todo@4.0.0 build
+> tsc --noEmit && vite build
+
+src/App.tsx(4,26): error TS2307: Cannot find module './pages/TodoPages' or its corresponding type declarations.
+Exit code: 2

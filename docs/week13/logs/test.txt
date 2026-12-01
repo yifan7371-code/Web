@@ -1,0 +1,17 @@
+$ npm run test
+
+> week11-todo@4.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 D:/桌面/基于Web的编程/13/第13周最终代码
+
+ ✓ tests/todo.test.ts (6 tests) 4ms
+ ✓ tests/review.test.ts (17 tests) 5ms
+
+ Test Files  2 passed (2)
+      Tests  23 passed (23)
+   Start at  20:59:52
+   Duration  525ms (transform 60ms, setup 0ms, collect 127ms, tests 9ms, environment 0ms, prepare 349ms)
+
+Exit code: 0

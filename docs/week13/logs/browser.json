@@ -1,0 +1,228 @@
+{
+  "origin": "http://127.0.0.1:4173",
+  "evidence": [
+    {
+      "name": "首页、生产资源和导航高亮",
+      "result": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:4173/",
+        "http": 200,
+        "assets": {
+          "script": "/assets/index-Dpg6ebPn.js",
+          "style": "/assets/index-Cz6v4XvK.css",
+          "favicon": "data:,"
+        },
+        "active": [
+          "首页"
+        ],
+        "homeStyle": "rgb(51, 65, 85)",
+        "todoInactiveStyle": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "name": "首页入口、Todo 导航高亮与站内切页",
+      "result": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:4173/todos",
+        "active": [
+          "待办"
+        ],
+        "todoStyle": "rgb(51, 65, 85)",
+        "homeInactiveStyle": "rgba(0, 0, 0, 0)",
+        "sameDocument": true,
+        "documentRequests": [
+          "/"
+        ]
+      }
+    },
+    {
+      "name": "输入校验",
+      "result": "PASS",
+      "details": {
+        "message": "请输入 1～200 个字符，不能包含 script 标签；编号已满时也无法添加。",
+        "items": []
+      }
+    },
+    {
+      "name": "新增和去除首尾空白",
+      "result": "PASS",
+      "details": {
+        "tasks": [
+          "完成第 13 周路由验收",
+          "保留构建日志",
+          "临时删除测试"
+        ],
+        "inputAfterAdd": ""
+      }
+    },
+    {
+      "name": "编辑任务",
+      "result": "PASS",
+      "details": {
+        "prompt": {
+          "type": "prompt",
+          "text": "修改任务",
+          "defaultValue": "完成第 13 周路由验收"
+        },
+        "tasks": [
+          "整理第 13 周验证材料",
+          "保留构建日志",
+          "临时删除测试"
+        ]
+      }
+    },
+    {
+      "name": "完成双向切换、删除和计数",
+      "result": "PASS",
+      "details": {
+        "checked": true,
+        "toggledBack": true,
+        "tasks": [
+          "整理第 13 周验证材料",
+          "保留构建日志"
+        ],
+        "count": "共 2 项，已完成 1 项"
+      }
+    },
+    {
+      "name": "三个筛选视图",
+      "result": "PASS",
+      "details": {
+        "active": [
+          "保留构建日志"
+        ],
+        "completed": [
+          "整理第 13 周验证材料"
+        ],
+        "all": [
+          "整理第 13 周验证材料",
+          "保留构建日志"
+        ],
+        "totalCount": "共 2 项，已完成 1 项"
+      }
+    },
+    {
+      "name": "切页前的主题、草稿、筛选与持久化",
+      "result": "PASS",
+      "details": {
+        "theme": "dark",
+        "draft": "尚未提交的草稿",
+        "filter": "进行中",
+        "todos": [
+          {
+            "id": 1,
+            "text": "整理第 13 周验证材料",
+            "completed": true
+          },
+          {
+            "id": 2,
+            "text": "保留构建日志",
+            "completed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "待办经首页往返后的状态",
+      "result": "PASS",
+      "details": {
+        "themeOnHome": "dark",
+        "themeOnReturn": "dark",
+        "draft": "",
+        "allSelected": true,
+        "visible": [
+          "整理第 13 周验证材料",
+          "保留构建日志"
+        ],
+        "sameDocument": true,
+        "savedTodosUnchanged": true,
+        "documentRequests": [
+          "/"
+        ]
+      }
+    },
+    {
+      "name": "浏览器后退和前进",
+      "result": "PASS",
+      "details": {
+        "back": {
+          "url": "http://127.0.0.1:4173/",
+          "active": [
+            "首页"
+          ],
+          "theme": "dark"
+        },
+        "forward": {
+          "url": "http://127.0.0.1:4173/todos",
+          "active": [
+            "待办"
+          ],
+          "tasks": [
+            "整理第 13 周验证材料",
+            "保留构建日志"
+          ],
+          "theme": "dark"
+        },
+        "documentRequests": [
+          "/"
+        ]
+      }
+    },
+    {
+      "name": "直接刷新 /todos",
+      "result": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:4173/todos",
+        "http": 200,
+        "theme": "light",
+        "tasks": [
+          "整理第 13 周验证材料",
+          "保留构建日志"
+        ],
+        "checked": true,
+        "storageUnchanged": true,
+        "sameDocument": false,
+        "documentRequests": [
+          "/",
+          "/todos"
+        ]
+      }
+    },
+    {
+      "name": "未知路径与 404 返回首页",
+      "result": "PASS",
+      "details": {
+        "requested": "http://127.0.0.1:4173/week13/unmatched-route",
+        "http": 200,
+        "active": [],
+        "returnedTo": "http://127.0.0.1:4173/",
+        "sameDocument": true,
+        "documentRequests": [
+          "/",
+          "/todos",
+          "/week13/unmatched-route"
+        ]
+      }
+    },
+    {
+      "name": "第 12 周结构与读取校验",
+      "result": "PASS",
+      "details": {
+        "tasks": [
+          "第 12 周已保存任务"
+        ],
+        "completed": true,
+        "message": "保存内容不完整，只恢复了可用任务。",
+        "originalStorageKept": true
+      }
+    },
+    {
+      "name": "生产页面脚本及资源错误",
+      "result": "PASS",
+      "details": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    }
+  ]
+}

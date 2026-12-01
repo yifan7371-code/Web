@@ -1,0 +1,6 @@
+$ npm run lint:all
+
+> week11-todo@4.0.0 lint:all
+> eslint src/ tests/ vite.config.ts --ext .ts,.tsx --max-warnings 3
+
+Exit code: 0
